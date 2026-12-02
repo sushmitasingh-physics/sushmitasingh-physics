@@ -76,6 +76,9 @@ Some highlights:
 ## 🚀 Projects
 
 - **[drag-tracking](https://github.com/sushmitasingh-physics/drag-tracking)**: fitting quadratic air drag to noisy projectile tracks. Kalman + RTS smoothing, robust least squares and a Monte Carlo study, with tests. *Python, NumPy, SciPy*
+
+  <img src="https://raw.githubusercontent.com/sushmitasingh-physics/drag-tracking/main/results/baseball/landing.png" width="620" alt="drag-tracking: landing point predicted from the first 1.5 s of a noisy track"/>
+
 - **SafeLand-AI, drone landing safety system (2025)**: an ML pipeline that classifies drone landing zones from terrain features, with over 90% accuracy in simulated landing tests, plus fallback decision trees for when the drone loses signal. *Python, scikit-learn, NumPy, Pandas*
 - **Earthquake data analysis dashboard (2024)**: cleaned and explored global earthquake data, trained scikit-learn models and built Plotly dashboards of magnitude and regional trends. *Python, Streamlit, scikit-learn, Plotly*
 
